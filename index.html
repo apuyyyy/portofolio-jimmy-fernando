@@ -335,6 +335,7 @@
     .contact-intro { max-width: 400px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
     .contact-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 28px; }
     .contact-link { display: flex; min-height: 66px; flex-direction: column; justify-content: center; gap: 5px; border: 1px solid var(--line); padding: 12px 14px; transition: border-color .18s ease, background .18s ease; }
+    .contact-link-full { grid-column: 1 / -1; }
     .contact-link:hover { border-color: var(--accent); background: var(--surface); }
     .contact-link small { color: var(--muted); font: 8.5px 'DM Mono', monospace; letter-spacing: .08em; text-transform: uppercase; }
     .contact-link span { overflow-wrap: anywhere; color: var(--accent-strong); font-size: 11px; font-weight: 600; }
@@ -952,11 +953,7 @@
               <small>Phone / WhatsApp</small>
               <span>+62 813-8464-8798</span>
             </a>
-            <a class="contact-link" href="https://github.com/apuyyyy" target="_blank" rel="noopener noreferrer">
-              <small>GitHub</small>
-              <span>github.com/apuyyyy</span>
-            </a>
-            <div class="contact-link">
+            <div class="contact-link contact-link-full">
               <small>Location</small>
               <span>East Jakarta, DKI Jakarta</span>
             </div>
