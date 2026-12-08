@@ -11,8 +11,8 @@
   <meta property="og:url" content="https://portofolio-jimmy-fernando.vercel.app/" />
   <meta property="og:title" content="Jimmy Fernando - Portofolio" />
   <meta property="og:description" content="Information Systems Graduate · Web Development, MySQL & UI/UX Design. Explore projects, experience, and technical competencies." />
-  <meta property="og:image" content="https://portofolio-jimmy-fernando.vercel.app/og-image.png?v=2" />
-  <meta property="og:image:secure_url" content="https://portofolio-jimmy-fernando.vercel.app/og-image.png?v=2" />
+  <meta property="og:image" content="https://portofolio-jimmy-fernando.vercel.app/og-image.png?v=3" />
+  <meta property="og:image:secure_url" content="https://portofolio-jimmy-fernando.vercel.app/og-image.png?v=3" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +23,7 @@
   <meta name="twitter:url" content="https://portofolio-jimmy-fernando.vercel.app/" />
   <meta name="twitter:title" content="Jimmy Fernando - Portofolio" />
   <meta name="twitter:description" content="Information Systems Graduate · Web Development, MySQL & UI/UX Design. Explore projects, experience, and technical competencies." />
-  <meta name="twitter:image" content="https://portofolio-jimmy-fernando.vercel.app/og-image.png?v=2" />
+  <meta name="twitter:image" content="https://portofolio-jimmy-fernando.vercel.app/og-image.png?v=3" />
 
   <meta name="color-scheme" content="light dark" />
   <title>Jimmy Fernando - Portofolio</title>
@@ -69,6 +69,7 @@
       --card-bg: #faf8f2;
       --code-bg: #eae7dc;
       --btn-text: #f3f0e8;
+      --portrait-bg: #324f3c;
     }
 
     /* PURE DARK THEME (OLED Pitch Black #000000 with crisp high contrast typography) */
@@ -90,6 +91,7 @@
       --card-bg: #0a0a0a;
       --code-bg: #141414;
       --btn-text: #000000;
+      --portrait-bg: #1c1c20;
     }
 
     * { box-sizing: border-box; }
@@ -224,7 +226,7 @@
     .hero-art { position: relative; min-height: 420px; overflow: hidden; border: 1px solid var(--line-strong); border-radius: 3px; background: var(--surface); box-shadow: var(--shadow); isolation: isolate; }
     .hero-art::before { position: absolute; z-index: 3; top: 24px; right: 24px; bottom: 24px; left: 24px; border: 1px solid var(--line); content: ''; pointer-events: none; }
     .art-grid { position: absolute; inset: 0; z-index: 0; opacity: .4; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 32px 32px; background-position: 24px 24px; mask-image: linear-gradient(to bottom, black 85%, transparent 100%); }
-    .art-portrait { position: absolute; z-index: 1; top: 48%; left: 48%; width: clamp(190px, 58%, 225px); aspect-ratio: 1; border: 1px solid var(--line-strong); outline: 1px solid var(--line); outline-offset: 4px; object-fit: cover; object-position: center center; box-shadow: 0 16px 36px rgba(0, 0, 0, .2); transform: translate(-50%, -50%); transition: transform .4s cubic-bezier(.16, 1, .3, 1), box-shadow .4s ease; border-radius: 2px; }
+    .art-portrait { position: absolute; z-index: 1; top: 48%; left: 48%; width: clamp(190px, 58%, 225px); aspect-ratio: 1; border: 1px solid var(--line-strong); outline: 1px solid var(--line); outline-offset: 4px; background-color: var(--portrait-bg); background-image: radial-gradient(circle at 50% 40%, rgba(255, 255, 255, .13) 0%, rgba(0, 0, 0, .35) 100%); object-fit: cover; object-position: center top; box-shadow: 0 16px 36px rgba(0, 0, 0, .2); transform: translate(-50%, -50%); transition: transform .4s cubic-bezier(.16, 1, .3, 1), box-shadow .4s ease, background-color .35s ease; border-radius: 2px; }
     .hero-art:hover .art-portrait { box-shadow: 0 22px 46px rgba(0, 0, 0, .35); transform: translate(-50%, -50%) scale(1.03); }
     .art-index { position: absolute; z-index: 4; top: 36px; left: 36px; color: var(--muted); font: 9px 'DM Mono', monospace; letter-spacing: .08em; }
     .art-index::before { display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--gold); content: ''; }
@@ -502,7 +504,7 @@
         <div class="hero-art" aria-label="Portrait of Jimmy Fernando" role="img">
           <div class="art-grid" aria-hidden="true"></div>
           <span class="art-index">FIELD NOTES · 01</span>
-          <img class="art-portrait" src="profile.png" alt="Jimmy Fernando" fetchpriority="high" decoding="async" />
+          <img class="art-portrait" src="profile.png?v=2" alt="Jimmy Fernando" fetchpriority="high" decoding="async" />
           <div class="art-signature">
             <strong>Jimmy Fernando</strong>
             <small>B.S. Information Systems</small>
